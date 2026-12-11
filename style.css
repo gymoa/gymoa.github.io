@@ -1,0 +1,27 @@
+:root{--ink:#2b1d0e;--muted:#6b5636;--gold:#c8902a;--gold-d:#8a5a12;--paper:#fbf3df;--paper-d:#f1e2bd;--line:#d9c08a}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:#e9d7a8 radial-gradient(ellipse at top,#fff7e0 0%,#ecd9a6 70%) fixed;line-height:1.7}
+a{color:var(--gold-d)}
+header.top{background:linear-gradient(#3a2610,#24170a);color:#fbe7b5;border-bottom:4px solid var(--gold);box-shadow:0 3px 10px rgba(0,0,0,.35)}
+header.top .in{max-width:880px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:22px;letter-spacing:.06em;color:#ffd77a;text-decoration:none;text-shadow:0 2px 0 #000}
+nav a{color:#fbe7b5;text-decoration:none;margin-left:16px;font-size:15px}
+nav a:hover{color:#ffd77a}
+main{max-width:880px;margin:28px auto;padding:0 16px}
+.card{background:linear-gradient(var(--paper),var(--paper-d));border:2px solid var(--line);border-radius:14px;padding:26px 28px;margin-bottom:22px;box-shadow:0 6px 18px rgba(70,40,0,.25),inset 0 1px 0 #fff}
+.hero{text-align:center;padding:40px 24px}
+.hero h1{margin:0 0 6px;font-size:36px;color:var(--gold-d)}
+.hero p{margin:4px 0;color:var(--muted)}
+h2{color:var(--gold-d);border-bottom:2px solid var(--line);padding-bottom:6px;margin-top:0}
+h3{margin:22px 0 6px}
+.en{color:var(--muted);font-size:.95em}
+.badge{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;margin:2px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f3e1b4}
+dl.info{display:grid;grid-template-columns:max-content 1fr;gap:4px 18px;margin:0}
+dl.info dt{font-weight:700}
+dl.info dd{margin:0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px 40px}
+.lang{float:right;font-size:14px}
+@media(max-width:560px){.card{padding:20px 18px}.hero h1{font-size:28px}nav a{margin:0 12px 0 0}dl.info{grid-template-columns:1fr}}
