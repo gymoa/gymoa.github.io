@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>우당탕수비대</title>
+<meta name="description" content="영웅을 소환하고 합체해 성을 지키는 세로형 타워 디펜스. 우당탕수비대를 TestFlight 베타로 먼저 만나 보세요.">
+<meta property="og:title" content="우당탕수비대 · Rumble Defenders">
+<meta property="og:description" content="영웅을 소환하고 합체해 성을 지키는 세로형 타워 디펜스">
+<meta property="og:image" content="https://gymoa.github.io/rumble/img/dragon.webp">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--navy:#141842;--sky:#bfe6ff;--cream:#fff5dc;--yellow:#ffc61c;--teal:#2fe0cf;--ink:#1b1d3d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--navy);color:var(--ink);font:17px/1.65 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.btn,.grades b,nav{font-family:Jua,"Apple SD Gothic Neo",sans-serif;font-weight:400}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}
+h2,.lead{text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px);line-height:1.12}
+h3{font-size:26px;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.in{max-width:1180px;margin:auto;padding-inline:20px}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+header .in{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:16px}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav{display:flex;gap:22px;font-size:18px}
+nav a:hover{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:8px 30px;border-radius:16px;font-size:23px;text-decoration:none;background:linear-gradient(#ffe066,#ffb400);color:#3b2300;border:3px solid #fff3c4;box-shadow:0 5px 0 #b36b00,0 12px 24px #0006}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #b36b00}
+
+.hero{position:relative;color:#fff;background:linear-gradient(115deg,#141842 30%,#4a2f63)}
+.hero .art{position:absolute;inset:0 0 0 auto;width:68%;background:url(img/dragon.webp) right center/cover;-webkit-mask:linear-gradient(90deg,#0000,#000 34%);mask:linear-gradient(90deg,#0000,#000 34%)}
+.hero .in{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px;min-height:min(680px,calc(100vh - 56px));padding-block:40px}
+.hero h1{width:min(440px,78vw)}
+.hero .lead{max-width:22em;font-size:20px;font-weight:500;text-shadow:0 2px 8px #141842}
+.note{font-size:15px;color:#dcdcf5}
+
+.play{background:linear-gradient(#8fd0ff,var(--sky) 60%,#d9f3c9)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(32px,7vw,96px);align-items:center;padding-block:clamp(56px,8vw,104px)}
+.phone{border:10px solid var(--navy);border-radius:40px;overflow:hidden;box-shadow:0 24px 50px #14184266;background:var(--navy);width:100%;max-width:360px;margin-inline:auto}
+.steps{list-style:none;display:grid;gap:24px;margin-top:32px}
+.steps p{margin-top:4px;max-width:34em}
+.grades{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.grades b{padding:5px 16px;border-radius:10px;color:#fff;font-size:19px;background:var(--c);box-shadow:inset 0 -3px 0 #0003;text-shadow:0 1px 2px #0008}
+
+.modes{background:var(--navy);color:#fff;padding-block:clamp(56px,8vw,96px)}
+.modes .in>p{margin-top:12px;max-width:36em}
+.mode{position:relative;border-radius:22px;overflow:hidden;margin-top:20px;aspect-ratio:3/1;background:var(--b) center/cover;display:flex;flex-direction:column;justify-content:center;padding-left:62%;padding-right:24px}
+.modes .in>p+.mode{margin-top:32px}
+.mode h3{font-size:clamp(30px,4vw,48px)}
+.mode p{margin-top:6px;font-size:clamp(16px,1.6vw,19px)}
+
+.relic{background:var(--cream)}
+.relic .two{grid-template-columns:minmax(0,360px) minmax(0,1fr)}
+.relic p{margin-top:16px;max-width:32em}
+
+.all{margin-top:28px;border-radius:18px;width:100%;max-width:560px}
+
+.coop{background:#2b1b4a;color:#fff}
+.coop .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(56px,8vw,96px)}
+.coop p{margin-top:14px;font-size:18px}
+.coop img{border-radius:24px;width:100%}
+
+.news{background:var(--sky);padding-block:clamp(56px,8vw,96px)}
+.news h3{margin-top:28px;font-size:22px}
+.news ul{list-style:none;margin-top:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.news li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;align-items:center;padding-block:16px;border-top:2px solid #1418421f}
+.news b{display:block;font-size:18px}
+.news img{width:76px;height:76px;object-fit:contain}
+
+.last{background:#5d9c3a url(img/boar.webp) center 22%/cover;text-align:center;padding-block:clamp(40px,6vw,64px) clamp(260px,38vw,500px)}
+.last h2{color:#fff;text-shadow:0 0 6px var(--navy),0 3px 0 var(--navy),0 0 18px #141842cc;margin-bottom:22px}
+footer{background:var(--navy);color:#d5d7f0;font-size:15px;padding-block:28px}
+footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+footer span{margin-right:auto}
+
+@media(max-width:760px){
+ nav{gap:16px;font-size:17px}
+ .hero{background:#5aa7f5}
+ .hero .art{display:none}
+ .hero .in{min-height:0;padding:0;gap:0;align-items:stretch}
+ .hero h1{width:auto}
+ .hero .lead,.hero .note{padding-inline:20px;max-width:none;text-align:center}
+ .hero .act{background:var(--navy);margin-top:-30px;border-radius:26px 26px 0 0;padding-block:26px 34px;display:grid;gap:18px;justify-items:center;position:relative}
+ .two,.relic .two{grid-template-columns:minmax(0,1fr)}
+ .phone{max-width:300px}
+ .relic .phone{order:2}
+ .mode{aspect-ratio:auto;padding:calc(58vw) 20px 20px;background:var(--g) var(--b) left top/auto 64vw no-repeat}
+ .coop{overflow:hidden}.coop .in{grid-template-columns:minmax(0,1fr);padding-block:0 48px}.coop img{order:-1;border-radius:0;width:100vw;max-width:none;margin-left:-20px}
+ .news ul{grid-template-columns:minmax(0,1fr)}
+ .last{background-size:auto 78vw;background-color:#8ec1e8;background-position:60% bottom;background-repeat:no-repeat;padding-bottom:84vw}
+}
+@media(min-width:761px){.hero .act{display:contents}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in"><a href="https://gymoa.github.io/">GY MOA</a>
+<nav aria-label="메뉴"><a href="#play">게임 소개</a><a href="#news">소식</a><a href="#start">베타 참여</a></nav></div></header>
+<main>
+<section class="hero"><div class="art" role="img" aria-label="다리 위에서 검은 용에게 쫓기는 수비대원들"></div>
+<div class="in">
+ <h1><picture><source media="(max-width:760px)" srcset="img/title-portrait.webp" width="941" height="1672"><img src="img/logo.webp" width="1100" height="722" alt="우당탕수비대"></picture></h1>
+ <div class="act">
+ <p class="lead">영웅을 소환하고 합체해 몰려오는 적으로부터 성을 지키는 세로형 타워 디펜스</p>
+ <a class="btn" href="https://testflight.apple.com/join/atWSF9zj">아이폰 베타 참여하기</a>
+ <p class="note">TestFlight 베타 진행 중 · 안드로이드 출시 예정</p>
+ </div>
+</div></section>
+
+<section class="play" id="play"><div class="in two">
+ <div><h2>뽑고, 합치고, 막아 내세요</h2>
+ <ol class="steps">
+  <li><h3>소환</h3><p>전투에서 모은 골드로 영웅을 부릅니다. 어떤 영웅이 나올지는 매번 달라요.</p></li>
+  <li><h3>합체</h3><p>같은 영웅 둘을 합치면 다음 등급 영웅이 나타납니다. 신화는 같은 전설 둘과 영웅 등급 하나로 만들어요.</p>
+   <div class="grades"><b style="--c:#7d8ba3">노말</b><b style="--c:#2f86c8">희귀</b><b style="--c:#9a55c9">영웅</b><b style="--c:#d1900f">전설</b><b style="--c:#f0641a">신화</b></div></li>
+  <li><h3>배치와 강화</h3><p>전투 중에도 영웅을 끌어 자리를 바꾸고, 영혼석으로 공격력을 키웁니다. 성 체력이 0이 되기 전에 막아 내세요.</p></li>
+ </ol></div>
+ <div class="phone"><img src="img/play.webp" width="900" height="1600" loading="lazy" alt="헬 난이도 전투 화면. 용암 지대의 길목에 영웅들이 소환되고 있다"></div>
+</div></section>
+
+<section class="modes"><div class="in">
+ <h2>갈수록 험해지는 세 전장</h2>
+ <p>보통을 깨면 어려움이, 어려움을 깨면 헬이 열립니다.</p>
+ <div class="mode" style="--b:url(img/normal.webp);--g:linear-gradient(#0f4a5c00 44vw,#0f4a5c 62vw),"><h3>보통</h3><p>슬라임이 몰려오는 성문 앞, 30웨이브</p></div>
+ <div class="mode" style="--b:url(img/hard.webp);--g:linear-gradient(#24103a00 44vw,#24103a 62vw),"><h3>어려움</h3><p>골렘이 깨어난 달빛 폐허, 40웨이브</p></div>
+ <div class="mode" style="--b:url(img/hell.webp);--g:linear-gradient(#26060a00 44vw,#26060a 62vw),"><h3>헬</h3><p>용암이 흐르는 지옥문, 40웨이브</p></div>
+</div></section>
+
+<section class="relic"><div class="in two">
+ <div class="phone"><img src="img/relic.webp" width="960" height="1530" loading="lazy" alt="성물 뽑기 화면. 빛나는 보물 상자가 놓여 있다"></div>
+ <div><h2>성물 12종으로 만드는 나만의 조합</h2>
+ <p>수호자의 군기는 기본 공격 피해를, 새벽의 종은 공격 속도를 올려 줍니다. 상자에서 성물을 모으고, 같은 성물이 쌓이면 강화해 다음 원정을 더 든든하게 준비하세요.</p><img class="all" src="img/relics12.webp" width="862" height="676" loading="lazy" alt="성물 12종: 수호자의 군기, 마력의 수정, 비전의 서, 새벽의 종, 매눈 부적, 용의 송곳니, 개척자의 주머니, 전리품 저울, 지원의 나팔, 영웅의 봉인서, 성, 관문"></div>
+</div></section>
+
+<section class="coop"><div class="in"><div><h2>혼자서도, 함께서도</h2><p>2인 협동 모드에서는 둘이 같은 전장을 지킵니다. 함께할 사람이 없으면 AI와 출전하세요.</p></div><img src="img/camp.webp" width="1536" height="1024" loading="lazy" alt="모닥불 앞에서 지도를 펼쳐 놓고 작전을 짜는 수비대원들"></div></section>
+
+<section class="news" id="news"><div class="in"><h2>업데이트 소식</h2><h3>12월 14일</h3><ul>
+ <li><img src="img/n1.webp" alt="" width="152" height="152"><div><b>침투 대작전 새 단장</b>3층 던전에 도전해요. 방 순서와 버프가 매번 달라져요.</div></li>
+ <li><img src="img/n2.webp" alt="" width="152" height="152"><div><b>난이도 순차 해금</b>보통을 깨면 어려움, 어려움을 깨면 헬이 열려요.</div></li>
+ <li><img src="img/n3.webp" alt="" width="152" height="152"><div><b>성물 화면 새 단장</b>강화와 뽑기 탭으로 나뉘고 상자를 여는 연출이 생겼어요.</div></li>
+ <li><img src="img/n4.webp" alt="" width="152" height="152"><div><b>희귀 해골병사 강화</b>공격력이 크게 오르고, 전투 강화 효과도 커졌어요.</div></li>
+</ul></div></section>
+
+<section class="last" id="start"><div class="in"><h2>수비대에 자리 하나 비워 뒀어요</h2><a class="btn" href="https://testflight.apple.com/join/atWSF9zj">아이폰 베타 참여하기</a></div></section>
+</main>
+<footer><div class="in"><span>© 2026 GY MOA (지와이모아)</span><a href="https://gymoa.github.io/privacy.html">개인정보처리방침</a><a href="https://gymoa.github.io/delete-account.html">계정 및 데이터 삭제</a><a href="mailto:gymoa.dev@gmail.com">gymoa.dev@gmail.com</a></div></footer>
+</body></html>
