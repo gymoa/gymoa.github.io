@@ -72,7 +72,7 @@ nav a:hover{color:var(--yellow)}
 .news li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;align-items:center;padding-block:16px;border-top:2px solid #1418421f}
 .news b{display:block;font-size:18px}
 .news img{width:76px;height:76px;object-fit:contain}
-.android{margin-top:8px;padding:20px 24px;border-radius:16px;background:#ffffffb3}.android b{font-size:20px}.android p{margin-top:6px}.android ol{margin:12px 0 0 22px;display:grid;gap:10px}.news .android li{display:list-item;padding:0;border:0}.android a{font-family:Jua,"Apple SD Gothic Neo",sans-serif;font-size:19px;color:#1a4fd6}.android span{display:block;font-size:15px;opacity:.8}
+.android{margin-top:24px;padding:20px 24px;border-radius:16px;background:#ffffffb3}.android b{font-size:20px}.android p{margin-top:6px}.android ol{margin:12px 0 0 22px;display:grid;gap:10px}.news .android li{display:list-item;padding:0;border:0}.android ol+p{margin-top:14px}.android li a{color:#1a4fd6}.android .btn{margin-top:18px}
 
 .last{background:#5d9c3a url(img/boar.webp) center 22%/cover;text-align:center;padding-block:clamp(40px,6vw,64px) clamp(260px,38vw,500px)}
 .last h2{color:#fff;text-shadow:0 0 6px var(--navy),0 3px 0 var(--navy),0 0 18px #141842cc;margin-bottom:22px}
@@ -110,8 +110,8 @@ footer span{margin-right:auto}
  <h1><picture><source media="(max-width:760px)" srcset="img/title-portrait.webp" width="941" height="1672"><img src="img/logo.webp" width="1100" height="722" alt="우당탕수비대"></picture></h1>
  <div class="act">
  <p class="lead">영웅을 소환하고 합체해 몰려오는 적으로부터 성을 지키는 세로형 타워 디펜스</p>
- <div class="btns"><a class="btn" href="https://testflight.apple.com/join/atWSF9zj">아이폰 베타 참여하기</a><a class="btn" href="#news">안드로이드 베타 참여하기</a></div>
- <p class="note">아이폰 TestFlight · 안드로이드 Google Play 베타 진행 중</p>
+ <div class="btns"><a class="btn" href="https://testflight.apple.com/join/atWSF9zj">아이폰 베타 참여하기</a><a class="btn" href="#android">안드로이드 베타 신청하기</a></div>
+ <p class="note">아이폰 TestFlight · 안드로이드 베타 신청 받는 중</p>
  </div>
 </div></section>
 
@@ -142,7 +142,13 @@ footer span{margin-right:auto}
 
 <section class="coop"><div class="in"><div><h2>혼자서도, 함께서도</h2><p>2인 협동 모드에서는 둘이 같은 전장을 지킵니다. 함께할 사람이 없으면 AI와 출전하세요.</p></div><img src="img/camp.webp" width="1536" height="1024" loading="lazy" alt="모닥불 앞에서 지도를 펼쳐 놓고 작전을 짜는 수비대원들"></div></section>
 
-<section class="news" id="news"><div class="in"><h2>업데이트 소식</h2><h3>12월 23일</h3><ul>
+<section class="news" id="news"><div class="in"><h2>업데이트 소식</h2>
+<div class="android" id="android"><b>안드로이드 베타 신청</b><p>새 버전을 준비하고 있어요. 미리 신청해 주시면 준비되는 대로 참여 링크를 보내 드려요. 지금은 한국에서만 참여할 수 있어요.</p><ol>
+ <li>Play 스토어에서 쓰는 Google 이메일 주소를 <a href="mailto:gymoa.dev@gmail.com?subject=%5B%EC%9A%B0%EB%8B%B9%ED%83%95%EC%88%98%EB%B9%84%EB%8C%80%5D%20%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%20%EB%B2%A0%ED%83%80%20%EC%8B%A0%EC%B2%AD&amp;body=Play%20%EC%8A%A4%ED%86%A0%EC%96%B4%EC%97%90%EC%84%9C%20%EC%93%B0%EB%8A%94%20Google%20%EC%9D%B4%EB%A9%94%EC%9D%BC%3A%20">gymoa.dev@gmail.com</a>으로 보내 주세요.</li>
+ <li>등록이 끝나면 이메일로 참여 링크를 보내 드려요.</li>
+ <li>링크에서 참여를 누르고 Play 스토어에서 설치하거나 업데이트해요.</li>
+</ol><p><strong>이미 게임이 있다면 지우지 말고 업데이트해 주세요.</strong> 기록이 그대로 이어져요.</p><a class="btn" href="mailto:gymoa.dev@gmail.com?subject=%5B%EC%9A%B0%EB%8B%B9%ED%83%95%EC%88%98%EB%B9%84%EB%8C%80%5D%20%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%20%EB%B2%A0%ED%83%80%20%EC%8B%A0%EC%B2%AD&amp;body=Play%20%EC%8A%A4%ED%86%A0%EC%96%B4%EC%97%90%EC%84%9C%20%EC%93%B0%EB%8A%94%20Google%20%EC%9D%B4%EB%A9%94%EC%9D%BC%3A%20">이메일로 신청하기</a></div>
+<h3>12월 23일</h3><ul>
  <li><img src="img/n13.png" alt="" width="152" height="152"><div><b>영웅 모집 카드 공개</b>레버 대신 카드를 뒤집어 모집 결과를 확인해요.</div></li>
  <li><img src="img/n14.png" alt="" width="152" height="152"><div><b>첫 원정 선물</b>첫 사막 원정을 마치면 병사 영혼석, 골드, 모집권을 받아요.</div></li>
  <li><img src="img/n15.png" alt="" width="152" height="152"><div><b>전투 작전</b>보통 원정 중에 작전이 열리고, 보스 전에 달성하면 보상을 받아요.</div></li>
@@ -160,11 +166,6 @@ footer span{margin-right:auto}
  <li><img src="img/n7.webp" alt="" width="152" height="152"><div><b>모집 확률 안내</b>등장 확률과 당첨 확률을 나눠서 알려 줘요.</div></li>
  <li><img src="img/n8.webp" alt="" width="152" height="152"><div><b>저장과 구매 오류 수정</b>저장, 구매, 광고 보상에서 생기던 문제를 고쳤어요.</div></li>
 </ul>
-<h3>12월 15일</h3>
-<div class="android"><b>안드로이드 테스트 시작!</b><p>안드로이드 폰에서 Google 계정으로 아래 순서대로 눌러 주세요. 지금은 한국에서만 참여할 수 있어요.</p><ol>
- <li><a href="https://groups.google.com/g/-rumble-testers">테스터 모임 가입하기</a><span>그룹 페이지에서 ‘그룹 가입’을 눌러요.</span></li>
- <li><a href="https://play.google.com/apps/testing/com.gymoa.rumbledefenders">테스트 참여하기</a><span>‘테스터 되기’를 누른 뒤 Play 스토어에서 설치해요.</span></li>
-</ol></div>
 <h3>12월 14일</h3><ul>
  <li><img src="img/n1.webp" alt="" width="152" height="152"><div><b>침투 대작전 새 단장</b>3층 던전에 도전해요. 방 순서와 버프가 매번 달라져요.</div></li>
  <li><img src="img/n2.webp" alt="" width="152" height="152"><div><b>난이도 순차 해금</b>보통을 깨면 어려움, 어려움을 깨면 헬이 열려요.</div></li>
@@ -172,7 +173,7 @@ footer span{margin-right:auto}
  <li><img src="img/n4.webp" alt="" width="152" height="152"><div><b>희귀 해골병사 강화</b>공격력이 크게 오르고, 전투 강화 효과도 커졌어요.</div></li>
 </ul></div></section>
 
-<section class="last" id="start"><div class="in"><h2>수비대에 자리 하나 비워 뒀어요</h2><div class="btns"><a class="btn" href="https://testflight.apple.com/join/atWSF9zj">아이폰 베타 참여하기</a><a class="btn" href="#news">안드로이드 베타 참여하기</a></div></div></section>
+<section class="last" id="start"><div class="in"><h2>수비대에 자리 하나 비워 뒀어요</h2><div class="btns"><a class="btn" href="https://testflight.apple.com/join/atWSF9zj">아이폰 베타 참여하기</a><a class="btn" href="#android">안드로이드 베타 신청하기</a></div></div></section>
 </main>
 <footer><div class="in"><span>© 2026 GY MOA (지와이모아)</span><a href="https://gymoa.github.io/privacy.html">개인정보처리방침</a><a href="https://gymoa.github.io/delete-account.html">계정 및 데이터 삭제</a><a href="mailto:gymoa.dev@gmail.com">gymoa.dev@gmail.com</a></div></footer>
 </body></html>
